@@ -104,7 +104,7 @@ fun AlbumCard(album: Album, onClick: () -> Unit) {
             .clickable { onClick() }
     ) {
         AsyncImage(
-            model = album.cover,
+            model = album.image,
             contentDescription = null,
             contentScale = ContentScale.Crop,
             modifier = Modifier.fillMaxSize()
@@ -134,7 +134,7 @@ fun RecentlyPlayedItem(album: Album, onClick: () -> Unit) {
     ) {
         Row(modifier = Modifier.padding(12.dp), verticalAlignment = Alignment.CenterVertically) {
             AsyncImage(
-                model = album.cover,
+                model = album.image,
                 contentDescription = null,
                 contentScale = ContentScale.Crop,
                 modifier = Modifier.size(48.dp).clip(RoundedCornerShape(8.dp))
@@ -158,7 +158,7 @@ fun MiniPlayer(album: Album, modifier: Modifier = Modifier) {
     ) {
         Row(modifier = Modifier.padding(12.dp), verticalAlignment = Alignment.CenterVertically) {
             AsyncImage(
-                model = album.cover,
+                model = album.image,
                 contentDescription = null,
                 contentScale = ContentScale.Crop,
                 modifier = Modifier.size(48.dp).clip(RoundedCornerShape(8.dp))

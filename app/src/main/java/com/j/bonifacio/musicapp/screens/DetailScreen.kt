@@ -58,7 +58,7 @@ fun DetailScreen(albumId: String, onBack: () -> Unit) {
                 item {
                     Box(modifier = Modifier.fillMaxWidth().height(280.dp)) {
                         AsyncImage(
-                            model = a.cover,
+                            model = a.image,
                             contentDescription = null,
                             contentScale = ContentScale.Crop,
                             modifier = Modifier.fillMaxSize()
@@ -144,7 +144,7 @@ fun DetailScreen(albumId: String, onBack: () -> Unit) {
                     ) {
                         Row(modifier = Modifier.padding(12.dp), verticalAlignment = Alignment.CenterVertically) {
                             AsyncImage(
-                                model = a.cover,
+                                model = a.image,
                                 contentDescription = null,
                                 contentScale = ContentScale.Crop,
                                 modifier = Modifier.size(48.dp).clip(RoundedCornerShape(8.dp))
